@@ -17,6 +17,21 @@ edited.
   with `sync_mirror.py` after every merge, so both show the same history.
   Each entry says whether the mirror was synced.
 
+## 2026-11-30: weekly watch
+
+**Watch review.** Run 2026-11-30 (window 2026-11-22 to 2026-11-30), recorded
+in [watch/watch-history.md](watch/watch-history.md) (PR #57). One issue
+filed: a response-header CRLF/injection checklist item after OWASP's Input
+Validation Cheat Sheet update
+([#56](https://github.com/Robin-IA/ia-explorer-checks/issues/56)).
+
+**Changes**
+
+- this PR: the security checklist says to reject request data that reaches
+  a response header if it carries CR or LF (fixes #56).
+
+**VERSION** 2026.11.30.1. **Mirror** synced after merge.
+
 ## 2026-11-23: weekly watch
 
 **Watch review.** Run 2026-11-23 (window 2026-11-15 to 2026-11-23), recorded
