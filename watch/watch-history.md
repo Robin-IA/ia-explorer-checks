@@ -14,6 +14,34 @@ check), the window, and one row per source:
 Issues filed are linked from the row that led to them. Entries are added,
 never edited.
 
+## 2026-11-30: weekly task
+
+Window 2026-11-22 to 2026-11-30.
+
+| Source | Result | Outcome |
+|---|---|---|
+| OWASP Top 10 | read: no commits in the window | none |
+| OWASP ASVS | read: contribution-tag documentation and a regex raw-string fix (#3458, #3450); the `latest` release was re-tagged 2026-11-27 over v5.0.0, no chapter names changed | none |
+| OWASP AISVS | read: 1.02 development only (C8.3.1 wording, C10.4 retiring 10.4.2 into 2.1.3); no release since v1.01 (2026-10-16), which the checklist cites | none |
+| OWASP Secure Headers | read: dead-link cleanup and three more directives added to the proposed Permissions-Policy value (local-fonts, bluetooth, compute-pressure); the checks do not check Permissions-Policy | none |
+| OWASP Cheat Sheet Series | read: 32 commits. New Server-Side Document and Media Rendering, Service Hardening and Secure Application Development cheat sheets; OAuth2, REST, NPM, MCP, Docker and logging updates. The Input Validation Cheat Sheet added a CRLF-in-response-header-values section (892d118, 2026-11-28): the checklist's "Server input is validated" item has nothing for request data reaching a response header (a redirect, a cookie) | [#56](https://github.com/Robin-IA/ia-explorer-checks/issues/56) |
+| MDN blog feed | read: no entries in the window (newest 2026-06-15) | none |
+| Xygeni: OWASP Top 10 2025 explained | not read: background only, not watched | none |
+| GitHub Advisory Database (pip, npm) | read: pip advisories for codebase-memory-mcp, PyTables, Jupyter MCP Server, soapbar; npm for codebase-memory-mcp, PowerShell MCP, mcp-ssh-manager, isomorphic-git, node-opcua-client, @waline/client, ruflo MCP bridge, i18next, Xen Orchestra. None is on the explorer stack or in a tool the checks run beyond what pip-audit reports | none |
+| OSV.dev | not read: answers only queries for a named package and version, and none was needed; `js_libraries.py` queries it live | none |
+| Retire.js | read: es-toolkit added and several packages' advisory entries refreshed in `jsrepository.json` (2026-11-24), which `js_libraries.py` reads live | none |
+| CISA KEV | read: 20 added with `dateAdded` in the window (TYPO3, Rejetto HFS, GeoServer, Drupal, Juniper, Xen Orchestra, Danfoss, Mitel MiCollab, Optimizely, Idunno AntiCsrf, MONAI, N-able MailAssure). No Chromium or Chrome entry | none |
+| Wordfence | not read: HTTP 202 bot challenge; WordPress only | none |
+| Playwright for Python | read: no release since 1.65.2 (2026-11-14), the floor | none |
+| Git security advisories | read: no advisory in the window; the latest is GHSA-vp2w-7xxj-jvxr (2026-11-10), already handled | none |
+| Mozilla HTTP Observatory | read: dependency bumps only; no release since 1.7.2 (2026-10-26) | none |
+| securityheaders.com | not read: HTTP 403 | none |
+| SSL Labs | not read: a test form with no news; TLS is left to the host | none |
+| axe-core releases | read: latest is 4.14.1 (2026-11-16), already `AXE_VERSION` | none |
+| W3C WAI feed | read: feed regenerated 2026-11-23 but no entry published since 2026-11-10 (ATAG blog, already noted); none changes the standard named in the report | none |
+| WCAG | read: no releases, no commits in the window | none |
+| `requirements.txt` floors | read: latest html5lib 1.1, playwright 1.65.2, ruff 0.17.6, bandit 1.9.4, pip-audit 2.10.1; all at or above the floors | none |
+
 ## 2026-11-23: weekly task
 
 Window 2026-11-15 to 2026-11-23.
