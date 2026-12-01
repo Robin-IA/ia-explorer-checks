@@ -103,6 +103,16 @@ reflected-XSS route on a static site. Check them specifically.
   (`os.path.commonpath`; in Flask, `send_from_directory`). Stripping `..`
   is not a fix, and `os.path.join` drops the base when the second part is
   an absolute path.
+- **Response headers reflect no CR or LF** (A05 · V1): a value from the
+  request or from harvested data that reaches a response header — a
+  redirect `Location`, a `Set-Cookie` value — is checked for `\r`, `\n`
+  or NUL and rejected, not stripped: decode the value once, then
+  validate it, since a check on the encoded form misses `%0d%0a`.
+  Otherwise an attacker can end the header line and inject headers of
+  their own or start a second response
+  ([CWE-113](https://cwe.mitre.org/data/definitions/113.html)). Built
+  through the framework's own redirect and cookie API (Flask's
+  `redirect()`, `Response.set_cookie()`), never a raw header string.
 - **Configuration is safe to serve** (A02 · V13): Flask `debug` is off in
   the served configuration, the secret key comes from the environment, and
   the server listens only where it must (`127.0.0.1` behind a proxy, not
