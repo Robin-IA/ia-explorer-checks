@@ -14,6 +14,34 @@ check), the window, and one row per source:
 Issues filed are linked from the row that led to them. Entries are added,
 never edited.
 
+## 2026-12-08: weekly task
+
+Window 2026-11-30 to 2026-12-08.
+
+| Source | Result | Outcome |
+|---|---|---|
+| OWASP Top 10 | read: no commits in the window | none |
+| OWASP ASVS | read: editorial fixes (a requirement-count correction, "reauthentication" spelling, HSTS clarification) and contribution-tag documentation; the `latest` release was re-tagged 2026-12-08 over v5.0.0, no chapter names changed | none |
+| OWASP AISVS | read: 1.02 development only (C10.4.23 cross-server tool name collision control, workflow fixes); no release since v1.01 (2026-10-16), which the checklist cites | none |
+| OWASP Secure Headers | read: two more analysis tools added to the list, dashboard and stats syncs | none |
+| OWASP Cheat Sheet Series | read: 30 commits, mostly post-quantum migration guidance across many sheets (the checklist has no PQC item) and CI/build fixes. The SSRF Prevention Cheat Sheet was rewritten (a35ce33, 2026-12-02): domain-allowlist comparison is now case-insensitive-normalized, a DNS-rebinding warning was added, and multicast addresses must now be explicitly flagged since `ipaddress.is_global` treats them as global — confirmed locally (`ipaddress.ip_address("224.0.0.1").is_global` is `True`). The checklist's SSRF item has no multicast mention | [#59](https://github.com/Robin-IA/ia-explorer-checks/issues/59) |
+| MDN blog feed | read: no entries in the window (newest 2026-06-15) | none |
+| Xygeni: OWASP Top 10 2025 explained | not read: background only, not watched | none |
+| GitHub Advisory Database (pip, npm) | read: pip advisories for morgan, nextcloud-mcp-server, llm-council-core, everos, filelock (many), pymonocypher; npm for whatsapp-api-js, express-restify-mongoose, unzipper, tar (several), vue-i18n, websocket-driver, engine.io, minimatch, glob, cross-spawn, mongoose, dompurify, @theia/core, @waline/client, @convex-dev/auth. None is on the explorer stack or in a tool the checks run beyond what pip-audit reports | none |
+| OSV.dev | not read: answers only queries for a named package and version, and none was needed; `js_libraries.py` queries it live | none |
+| Retire.js | read: gsap, preact, bootstrap and dompurify entries added or refreshed in `jsrepository.json` (2026-12-04 to 2026-12-08), which `js_libraries.py` reads live | none |
+| CISA KEV | read: 7 added with `dateAdded` in the window (Microsoft Exchange Server, Azure API Management, Ping Identity PingIDM x2, Acronis Backup, TYPO3 CMS, Rejetto HFS). No Chromium or Chrome entry | none |
+| Wordfence | not read: HTTP 202 bot challenge; WordPress only | none |
+| Playwright for Python | read: 1.65.3 released 2026-12-01, bumping the bundled driver's `cross-spawn` (7.0.6 to 7.1.0) and Node.js (26.13.1 to 26.14.0) for a dependency advisory; no Browser Versions change, so no Chromium bump. `requirements.txt`'s `playwright>=1.65.2` floor still holds | none |
+| Git security advisories | read: no advisory in the window; the latest is GHSA-vp2w-7xxj-jvxr (2026-11-10), already handled | none |
+| Mozilla HTTP Observatory | read: dependency bumps, a Windows CA-bundle path fix, and an HSTS preload download auth fix; no release since 1.7.2 (2026-10-26); nothing changes the scoring rubric | none |
+| securityheaders.com | not read: HTTP 403 | none |
+| SSL Labs | read: a test form with no news; TLS is left to the host | none |
+| axe-core releases | read: latest is still 4.14.1 (2026-11-16), already `AXE_VERSION` | none |
+| W3C WAI feed | read: feed regenerated 2026-12-08 but no entry published since 2026-11-10; none changes the standard named in the report | none |
+| WCAG | read: two editorial commits (a stylesheet class fix, a wording rephrase in Understanding 1.4.5); no criteria changes | none |
+| `requirements.txt` floors | read: latest html5lib 1.1, playwright 1.65.3, ruff 0.17.6, bandit 1.9.4, pip-audit 2.10.1; all at or above the floors | none |
+
 ## 2026-11-30: weekly task
 
 Window 2026-11-22 to 2026-11-30.
