@@ -17,6 +17,23 @@ edited.
   with `sync_mirror.py` after every merge, so both show the same history.
   Each entry says whether the mirror was synced.
 
+## 2026-12-08: weekly watch
+
+**Watch review.** Run 2026-12-08 (window 2026-11-30 to 2026-12-08), recorded
+in [watch/watch-history.md](watch/watch-history.md) (PR #60). One issue
+filed: multicast addresses must be refused explicitly in the SSRF
+fetch-of-submitted-URLs item, after OWASP's SSRF Prevention Cheat Sheet
+rewrite
+([#59](https://github.com/Robin-IA/ia-explorer-checks/issues/59)).
+
+**Changes**
+
+- this PR: the security checklist's SSRF item says to refuse multicast
+  addresses explicitly, since `ipaddress.is_global` treats them as global
+  (fixes #59).
+
+**VERSION** 2026.12.08.1. **Mirror** synced after merge.
+
 ## 2026-11-30: weekly watch
 
 **Watch review.** Run 2026-11-30 (window 2026-11-22 to 2026-11-30), recorded
