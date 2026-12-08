@@ -147,10 +147,14 @@ reflected-XSS route on a static site. Check them specifically.
   NAT64 addresses (`64:ff9b::/96`, `64:ff9b:1::/48`) or check the IPv4
   address embedded in them, because Python reports
   `64:ff9b::a9fe:a9fe`, which reaches `169.254.169.254` through a NAT64
-  gateway, as global. Then check every address the name resolves to. A
-  pass needs both steps
+  gateway, as global. **Also refuse multicast addresses explicitly**:
+  `ipaddress.ip_address(a).is_global` reports a multicast address such as
+  `224.0.0.1` or `ff02::1` as global, so checking only `is_global` lets a
+  contributor point a fetch at one (`ipaddress.ip_address(a).is_multicast`
+  catches it). Then check every address the name resolves to. A pass
+  needs all three steps
   ([OWASP SSRF Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html),
-  2026-11-08).
+  2026-12-02).
 - **Scope of writes** (A06 · V5): uploads check type and size, stored
   names are generated rather than taken from the upload, and contributed
   text is escaped where it is shown.
