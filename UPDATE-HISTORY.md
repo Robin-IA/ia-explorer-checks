@@ -17,6 +17,21 @@ edited.
   with `sync_mirror.py` after every merge, so both show the same history.
   Each entry says whether the mirror was synced.
 
+## 2026-12-21: weekly watch
+
+**Watch review.** Run 2026-12-21 (window 2026-12-13 to 2026-12-21), recorded
+in [watch/watch-history.md](watch/watch-history.md) (PR #63). One issue
+filed: the `playwright` floor is behind a release whose bundled Node.js
+fixes a critical V8 JSON-parser use-after-free
+([#62](https://github.com/Robin-IA/ia-explorer-checks/issues/62)).
+
+**Changes**
+
+- this PR: `requirements.txt`'s `playwright` floor raised from 1.65.2 to
+  1.66.1, for the bundled Node.js fix (fixes #62).
+
+**VERSION** 2026.12.21.1. **Mirror** synced after merge.
+
 ## 2026-12-08: weekly watch
 
 **Watch review.** Run 2026-12-08 (window 2026-11-30 to 2026-12-08), recorded
