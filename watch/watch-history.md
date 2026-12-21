@@ -14,6 +14,34 @@ check), the window, and one row per source:
 Issues filed are linked from the row that led to them. Entries are added,
 never edited.
 
+## 2026-12-21: weekly task
+
+Window 2026-12-13 to 2026-12-21.
+
+| Source | Result | Outcome |
+|---|---|---|
+| OWASP Top 10 | read: no commits in the window | none |
+| OWASP ASVS | read: no commits in the window; `latest` release still v5.0.0, re-tagged 2026-12-08 | none |
+| OWASP AISVS | read: 15 commits, all 1.02 development (kill-switch wording, retired/added controls, a glossary appendix, streamed-response output controls); no release since v1.01 (2026-10-16), which the checklist cites | none |
+| OWASP Secure Headers | read: two dashboard file syncs only, no content change | none |
+| OWASP Cheat Sheet Series | read: 31 commits. Mostly broken-link and typo fixes, a new SSH Security Cheat Sheet, and non-breaking-space/whitespace cleanups in several sheets including the CSP and SSRF sheets. The HTML5 Security and Clickjacking Defense sheets were both updated to note that browsers now ignore any `X-Frame-Options` value other than `DENY`/`SAMEORIGIN` and to recommend CSP `frame-ancestors` as the modern defense — but `check_security.py`'s `check_headers` checks neither header today, so there is no existing recommendation for this to replace | none |
+| MDN blog feed | read: no entries in the window (newest 2026-06-15) | none |
+| Xygeni: OWASP Top 10 2025 explained | not read: background only, not watched | none |
+| GitHub Advisory Database (pip, npm) | read: pip advisories for pretalx, MONAILabel, vllm (x2); npm for Vaadin Icon/Rich Text Editor/Charts, TerriaJS Server, Node.js V8 JSON parser, Vite dev server, node-semver, Coder VS Code extension, network-ai (x2), tedious, parse-nested-form-data, Convex Auth/CLI (x5). None is on the explorer stack; the Node.js V8 advisory is handled through the Playwright row below | [#62](https://github.com/Robin-IA/ia-explorer-checks/issues/62) |
+| OSV.dev | not read: answers only queries for a named package and version, and none was needed; `js_libraries.py` queries it live | none |
+| Retire.js | read: a quill entry added to `jsrepository.json` (2026-12-18), which `js_libraries.py` reads live | none |
+| CISA KEV | read: 37 added with `dateAdded` in the window, including one Chromium entry (CVE-2024-3157, out-of-bounds write in the Compositing component, added 2026-12-16). Fixed in Chrome's April 2024 stable update, long before the Chromium (161) that Playwright 1.66.1 bundles — already fixed, no action | none |
+| Wordfence | not read: HTTP 202 bot challenge; WordPress only | none |
+| Playwright for Python | read: v1.66.0 (2026-12-10, new APIs, MP4 recordings, breaking changes to `wait_for_function`, aria snapshots, cookie paths and Python-regex translation — none used by `check_browser.py`) and v1.66.1 (2026-12-18, bundled Node.js 26.15.0 → 26.15.1, fixing GHSA-x786-6gw9-p85p, a critical V8 JSON-parser use-after-free). `requirements.txt`'s `playwright>=1.65.2` floor is behind the fix | [#62](https://github.com/Robin-IA/ia-explorer-checks/issues/62) |
+| Git security advisories | read: no advisory in the window; the latest is GHSA-vp2w-7xxj-jvxr (2026-11-10), already handled | none |
+| Mozilla HTTP Observatory | read: dependency bumps and CI-tooling updates only; no release since 1.7.2 (2026-10-26); nothing changes the scoring rubric | none |
+| securityheaders.com | not read: HTTP 403 | none |
+| SSL Labs | read: a test form with no news; TLS is left to the host | none |
+| axe-core releases | read: latest is still 4.14.1 (2026-11-16), already `AXE_VERSION` | none |
+| W3C WAI feed | read: feed regenerated 2026-12-18 but no entry published since 2026-11-10; none changes the standard named in the report | none |
+| WCAG | read: seven commits — grammar and formatting fixes, dependency bumps, and Understanding-document clarifications for 1.4.11 Non-text Contrast (icon/label-only boundary examples, a modal-dialog context example) and 2.5.7 Dragging Movements (a sentence on direct value entry being more efficient than nudging). Both are non-normative examples consistent with what the checklist already says; no criteria wording changed | none |
+| `requirements.txt` floors | read: latest html5lib 1.1, playwright 1.66.1, ruff 0.17.8, bandit 1.9.4, pip-audit 2.10.1; all at or above their floors except playwright (see above) | [#62](https://github.com/Robin-IA/ia-explorer-checks/issues/62) |
+
 ## 2026-12-08: weekly task
 
 Window 2026-11-30 to 2026-12-08.
