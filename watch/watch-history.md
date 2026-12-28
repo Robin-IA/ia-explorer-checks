@@ -14,6 +14,34 @@ check), the window, and one row per source:
 Issues filed are linked from the row that led to them. Entries are added,
 never edited.
 
+## 2026-12-28: weekly task
+
+Window 2026-12-20 to 2026-12-28.
+
+| Source | Result | Outcome |
+|---|---|---|
+| OWASP Top 10 | read: no commits in the window | none |
+| OWASP ASVS | read: no commits in the window; `latest` release still v5.0.0 | none |
+| OWASP AISVS | read: 3 commits, all 1.02 development (AGENTS.md process note, a glossary appendix addition, a models-used update); no release since v1.01 (2026-10-16), which the checklist cites | none |
+| OWASP Secure Headers | read: mostly dashboard file syncs and Analysis Tools list additions (alexi.sh, Goose Tools, an automatic QA grader) plus a PR-template reorganization; no header recommendation or value changed | none |
+| OWASP Cheat Sheet Series | read: dozens of commits. Checked the files the checklist cites directly: the CSRF sheet only added framework doc links to its standard header-name list (no change to the SameSite requirement this checklist already states); the CSP sheet had a non-breaking-space cleanup; the XSS sheet's CSS-context guidance was reworded to recommend `element.style.setProperty` with an allowlisted value over raw CSS hex encoding — this checklist's CSS-context item (security-review.md:30-37) already says exactly that, from issue #7; no SSRF or File Upload sheet changes | none |
+| MDN blog feed | read: no entries in the window (newest 2026-06-15) | none |
+| Xygeni: OWASP Top 10 2025 explained | not read: background only, not watched | none |
+| GitHub Advisory Database (pip, npm) | read: pip advisories for WsgiDAV, zeep, Snowflake drivers, AbstractIntegratedModule (x3), mcp-shell-server, suricata-update, pypdf, Wildcard Match, svglib, sqlparse, Pillow, numcodecs, ujson; npm for Novu, line/liff, OpenClaw (x7), domutils (x5), enclave-vm, sanitize-html, chrome-devtools-axi, KeyGuard Express, Hono, pnpm, es-toolkit, postcss-selector-parser, better-auth, axios, vm2 (x2), Highcharts/Vaadin, probe-image-size. None is on the explorer stack | none |
+| OSV.dev | not read: answers only queries for a named package and version, and none was needed; `js_libraries.py` queries it live | none |
+| Retire.js | read: entries added to `jsrepository.json` for axios, es-toolkit and handlebars (2026-12-23 and 2026-12-27), which `js_libraries.py` reads live | none |
+| CISA KEV | read: 6 added with `dateAdded` in the window (Quantum CatDV x2, Movable Type x2, ServiceNow AI Platform, Apple iOS/iPadOS); none is a Chromium/Chrome entry and none touches the explorer stack | none |
+| Wordfence | not read: HTTP 202 bot challenge; WordPress only | none |
+| Playwright for Python | read: still v1.66.1 (2026-12-18), no release in the window; `requirements.txt`'s `playwright>=1.66.1` floor already matches | none |
+| Git security advisories | read: no advisory in the window; the latest is GHSA-vp2w-7xxj-jvxr (2026-11-10), already handled | none |
+| Mozilla HTTP Observatory | read: two dependency-bump commits only; no release since 1.7.2 (2026-10-26); nothing changes the scoring rubric | none |
+| securityheaders.com | not read: HTTP 403 | none |
+| SSL Labs | read: a test form with no news; TLS is left to the host | none |
+| axe-core releases | read: latest is still 4.14.1 (2026-11-16), already `AXE_VERSION` | none |
+| W3C WAI feed | read: no entry published in the window; newest is still 2026-11-10 | none |
+| WCAG | read: two commits, a grammar fix and markup-indentation cleanup only; no criteria wording changed | none |
+| `requirements.txt` floors | read: latest html5lib 1.1, playwright 1.66.1, ruff 0.17.8, bandit 1.9.4, pip-audit 2.10.1, pytest 9.2.0; all at or above their floors | none |
+
 ## 2026-12-21: weekly task
 
 Window 2026-12-13 to 2026-12-21.
