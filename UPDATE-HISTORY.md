@@ -17,6 +17,16 @@ edited.
   with `sync_mirror.py` after every merge, so both show the same history.
   Each entry says whether the mirror was synced.
 
+## 2026-12-28: weekly watch
+
+**Watch review.** Run 2026-12-28 (window 2026-12-20 to 2026-12-28), recorded
+in [watch/watch-history.md](watch/watch-history.md) (PR #65). No issue
+filed: nothing read this week needs a change to the checks.
+
+**Changes:** Watch review: nothing to change.
+
+**VERSION** 2026.12.21.1 (unchanged). **Mirror** synced after merge.
+
 ## 2026-12-21: weekly watch
 
 **Watch review.** Run 2026-12-21 (window 2026-12-13 to 2026-12-21), recorded
